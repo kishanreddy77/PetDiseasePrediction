@@ -1,0 +1,7 @@
+Animal_Type,Breed,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Duration,Appetite_Loss,Vomiting,Diarrhea,Coughing,Labored_Breathing,Lameness,Skin_Lesions,Nasal_Discharge,Eye_Discharge,Body_Temperature,Heart_Rate,Top3Prediction
+Cat,Akita,Eye Discharge,Decreased Milk Yield,Appetite Loss,Eye Discharge,2 weeks,Yes,Yes,Yes,No,Yes,No,No,No,No,38.6°C,74,Other: 56.9%; Feline Calicivirus: 8.5%; Feline Herpesvirus: 5.9%
+Dog,Labrador,Fever,Lethargy,Appetite Loss,Vomiting,3 days,Yes,Yes,No,No,No,No,No,No,No,39.5C,120,Parvovirus: 56.2%; Other: 15.9%; Canine Distemper: 6.6%
+Dog,Labrador,Fever,Lethargy,Appetite Loss,Vomiting,3 days,Yes,Yes,No,No,No,No,No,No,No,39.5C,120,Parvovirus: 56.2%; Other: 15.9%; Canine Distemper: 6.6%
+Dog,Labrador,Fever,Lethargy,Appetite Loss,Vomiting,3 days,Yes,Yes,No,No,No,No,No,No,No,39.5C,120,Parvovirus: 56.2%; Other: 15.9%; Canine Distemper: 6.6%
+Dog,Labrador,Fever,Lethargy,Appetite Loss,Vomiting,3 days,Yes,Yes,No,No,No,No,No,No,No,39.5C,120,Parvovirus: 56.2%; Other: 15.9%; Canine Distemper: 6.6%
+Dog,Labrador,Fever,Lethargy,Appetite Loss,Vomiting,3 days,Yes,Yes,No,No,No,No,No,No,No,39.5C,120,Parvovirus: 56.2%; Other: 15.9%; Canine Distemper: 6.6%
